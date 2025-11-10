@@ -3,7 +3,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Contacto</title>
+<title>Contactos</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
